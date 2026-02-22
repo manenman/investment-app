@@ -34,7 +34,7 @@ const QUESTIONS = [
     { text: "10〜20%で止める", score: 100, advice: "プロ水準のリスク管理です。このまま維持してください。" },
     { text: "20〜30%", score: 66, advice: "OK。到達率とのバランスを定期的に確認しましょう。" },
     { text: "30〜50%", score: 33, advice: "回復に時間がかかりすぎます。20〜30%へ引き下げることを推奨します。" },
-    { text: "決めていない", score: 0, advice: "破産率が上がる最大の原因の一つです。数値で上限を設定することが必須です。" },
+    { text: "決めていない", score: 0, advice: "破産率が上がる最大の原因の一つです。数値で上限を設定することが必須です。\n\n📖 ドローダウン（DD）とは？\nDDとは「資産の最高値から現在値への下落幅」のこと。例えば100万円が70万円になったら DD=30%。DDの上限を決めておくことで、致命的な損失を防げます。まず「資産が20%減ったらその月はトレード停止」というルールから始めましょう。" },
   ]},
   { id: 6, category: "RISK", categoryLabel: "破産率管理", text: "1日（または1セッション）の損失上限は？", options: [
     { text: "資産の0.5%以下", score: 100, advice: "最高水準。1日の損失をここで止められるのは非常に強い武器です。" },
@@ -53,13 +53,13 @@ const QUESTIONS = [
     { text: "1.8以上", score: 100, advice: "素晴らしい水準。このRRを維持しながらトレード回数を増やしましょう。" },
     { text: "1.3〜1.8", score: 66, advice: "合格水準。利確位置のルール化でさらに上げられます。" },
     { text: "1.0〜1.3", score: 33, advice: "勝率依存の危うい構造になっています。RR改善を優先してください。" },
-    { text: "1.0未満", score: 0, advice: "期待値がマイナスになりやすい状態です。まず損小利大の構造に変えることが最優先です。" },
+    { text: "1.0未満", score: 0, advice: "期待値がマイナスになりやすい状態です。まず損小利大の構造に変えることが最優先です。\n\n📖 RR（リスクリワード）比の出し方\nRR = 平均利益 ÷ 平均損失。例えば平均利益が3,000円、平均損失が2,000円なら RR=1.5。まず直近10〜20回のトレードで「平均いくら勝ったか」「平均いくら負けたか」を記録するところから始めましょう。" },
   ]},
   { id: 9, category: "EDGE", categoryLabel: "到達率エンジン", text: "期待値（勝率×RR）を意識している？", options: [
     { text: "数式で管理している", score: 100, advice: "プロ水準の管理です。定期的に見直し続けてください。" },
     { text: "概念は理解している", score: 66, advice: "理解があるのは強み。計算を習慣化すると戦略の精度が上がります。" },
     { text: "あまり意識していない", score: 33, advice: "「勝率だけ」でトレードするのは危険です。まずRRを記録する習慣をつけましょう。" },
-    { text: "知らない", score: 0, advice: "最優先で学ぶべき概念です。期待値を知らずにトレードするのは致命的なリスクです。" },
+    { text: "知らない", score: 0, advice: "最優先で学ぶべき概念です。期待値を知らずにトレードするのは致命的なリスクです。\n\n📖 期待値（勝率×RR）をざっくり解説\n期待値 = 勝率×平均利益 − 敗率×平均損失。例：勝率50%・平均利益2万・平均損失1万なら 0.5×2 − 0.5×1 = +0.5万円/トレード。これがプラスなら長期的に勝てる戦略です。まずこの計算ができるようにしましょう。" },
   ]},
   { id: 10, category: "EDGE", categoryLabel: "到達率エンジン", text: "バックテスト/検証は？", options: [
     { text: "複数期間・条件で検証済み", score: 100, advice: "強い基盤があります。検証を続けて手法の精度を保ってください。" },
@@ -68,10 +68,10 @@ const QUESTIONS = [
     { text: "勘だけ", score: 0, advice: "到達率（利益）が運依存になっています。検証導入が最優先課題です。" },
   ]},
   { id: 11, category: "EDGE", categoryLabel: "到達率エンジン", text: "トレードルールは文章化されている？", options: [
-    { text: "エントリー/損切り/利確まで明文化", score: 100, advice: "完璧な状態です。ルールの定期レビューも忘れずに。" },
-    { text: "だいたい決まっている", score: 66, advice: "文章化するだけで遵守率が劇的に上がります。3行でもいいので書き出しましょう。" },
-    { text: "その場判断が多い", score: 33, advice: "裁量が多すぎます。まず「エントリー条件3つ」だけを固定するところから始めてください。" },
-    { text: "ルールがない", score: 0, advice: "ルール作りが全ての土台です。今すぐ作り始めてください。他の改善はその後です。" },
+    { text: "エントリー/損切り/利確まで明文化", score: 100, advice: "完璧な状態です。ルールの定期レビューも忘れずに。\n\n💡 ルールだけでなく習慣・性格改善も大事！参考動画👇\n株で資産1億になるために「やめた４つの習慣」\nhttps://www.youtube.com/watch?v=qgoTDB9f4YI" },
+    { text: "だいたい決まっている", score: 66, advice: "文章化するだけで遵守率が劇的に上がります。3行でもいいので書き出しましょう。\n\n💡 習慣・性格改善も大事！参考動画👇\n株で資産1億になるために「やめた４つの習慣」\nhttps://www.youtube.com/watch?v=qgoTDB9f4YI" },
+    { text: "その場判断が多い", score: 33, advice: "裁量が多すぎます。まず「エントリー条件3つ」だけを固定するところから始めてください。\n\n💡 習慣改善も並行して取り組もう！参考動画👇\n株で資産1億になるために「やめた４つの習慣」\nhttps://www.youtube.com/watch?v=qgoTDB9f4YI" },
+    { text: "ルールがない", score: 0, advice: "ルール作りが全ての土台です。今すぐ作り始めてください。他の改善はその後です。\n\n💡 ルールと一緒に習慣・性格改善も意識しよう！参考動画👇\n株で資産1億になるために「やめた４つの習慣」\nhttps://www.youtube.com/watch?v=qgoTDB9f4YI" },
   ]},
   { id: 12, category: "EDGE", categoryLabel: "到達率エンジン", text: "取引回数の安定性は？", options: [
     { text: "月間の回数が安定している", score: 100, advice: "安定した回数はエッジの証拠です。この状態を維持してください。" },
@@ -83,8 +83,8 @@ const QUESTIONS = [
   { id: 13, category: "BEHAV", categoryLabel: "行動・メンタル", text: "損失後の行動は？", options: [
     { text: "休む/条件一致まで待つ", score: 100, advice: "最良の行動です。損失後のクールダウンが長期成績を守ります。" },
     { text: "ロット下げて続ける", score: 66, advice: "OK。サイズを下げての継続は適切な対応です。" },
-    { text: "取り返しに行く", score: 33, advice: "連敗で破産に近づくパターンです。損失後は必ずクールダウン時間を設けてください。" },
-    { text: "感情で倍プッシュ", score: 0, advice: "最も危険な行動パターンです。ルールで物理的に止める仕組みを作ってください。" },
+    { text: "取り返しに行く", score: 33, advice: "連敗で破産に近づくパターンです。損失後は必ずクールダウン時間を設けてください。\n\n📺 おすすめ動画：デイトレで絶対に負ける銘柄10選！銘柄選定の方法！\nhttps://www.youtube.com/watch?v=z2KGXjUqX3M" },
+    { text: "感情で倍プッシュ", score: 0, advice: "最も危険な行動パターンです。ルールで物理的に止める仕組みを作ってください。\n\n📺 おすすめ動画：デイトレで絶対に負ける銘柄10選！銘柄選定の方法！\nhttps://www.youtube.com/watch?v=z2KGXjUqX3M" },
   ]},
   { id: 14, category: "BEHAV", categoryLabel: "行動・メンタル", text: "SNS/ニュースで売買判断を変えがち？", options: [
     { text: "ほぼ変えない", score: 100, advice: "優れた情報耐性です。自分のルールへの信頼が高い証拠です。" },
@@ -544,7 +544,23 @@ function DiagnosisResult({ answers, initialCapital }) {
                 <div style={{ fontSize: 13, color: "rgba(255,255,255,0.7)", marginBottom: 6 }}>Q{qNum}. {q.text}</div>
                 <div style={{ fontSize: 12, color: "rgba(255,255,255,0.45)", marginBottom: 4 }}>あなたの回答：<span style={{ color: "rgba(255,255,255,0.7)" }}>「{answer.text}」</span></div>
                 <div style={{ fontSize: 13, color: "rgba(255,255,255,0.85)", lineHeight: 1.6, background: "rgba(255,255,255,0.04)", borderRadius: 8, padding: "8px 12px" }}>
-                  💡 {answer.advice}
+                  {answer.advice.split("\n").map((line, li) => {
+                    const urlMatch = line.match(/(https?:\/\/[^\s]+)/);
+                    if (urlMatch) {
+                      const parts = line.split(urlMatch[0]);
+                      return (
+                        <div key={li} style={{ marginTop: li > 0 ? 6 : 0 }}>
+                          {parts[0]}
+                          <a href={urlMatch[0]} target="_blank" rel="noopener noreferrer"
+                            style={{ color: "#a5b4fc", textDecoration: "underline", wordBreak: "break-all" }}>
+                            {urlMatch[0]}
+                          </a>
+                          {parts[1]}
+                        </div>
+                      );
+                    }
+                    return <div key={li} style={{ marginTop: li > 0 ? 4 : 0 }}>{li === 0 ? `💡 ${line}` : line}</div>;
+                  })}
                 </div>
               </div>
             );
@@ -794,8 +810,17 @@ export default function App() {
   const [activeTab, setActiveTab] = useState("diagnosis");
   const [toolsTab, setToolsTab] = useState("risk");
 
+  // Shuffle options for each question on quiz start
+  const [shuffledQuestions, setShuffledQuestions] = useState([]);
+
   const startQuiz = () => {
     if (!capital || Number(capital) <= 0) return;
+    // Shuffle options within each question
+    const shuffled = QUESTIONS.map(q => ({
+      ...q,
+      options: [...q.options].sort(() => Math.random() - 0.5),
+    }));
+    setShuffledQuestions(shuffled);
     setAnswers([]);
     setCurrentQ(0);
     setScreen("quiz");
@@ -938,7 +963,7 @@ export default function App() {
 
   // QUIZ
   if (screen === "quiz") {
-    const q = QUESTIONS[currentQ];
+    const q = (shuffledQuestions.length > 0 ? shuffledQuestions : QUESTIONS)[currentQ];
     const progress = (currentQ / QUESTIONS.length) * 100;
 
     return (
@@ -1005,25 +1030,36 @@ export default function App() {
             {/* Tab bar */}
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 6, marginBottom: 24, background: "rgba(255,255,255,0.04)", borderRadius: 12, padding: 4 }}>
               {[
-                { key: "diagnosis", label: "📊 診断結果" },
-                { key: "risk", label: "📐 必要回数" },
-                { key: "monte", label: "🎲 モンテカルロ" },
-              ].map(({ key, label }) => (
-                <button key={key} onClick={() => { setActiveTab(key); }}
+                { key: "diagnosis", label: "📊 診断結果", disabled: false },
+                { key: "risk", label: "📐 必要回数", disabled: false },
+                { key: "monte", label: "🎲 モンテカルロ", disabled: true },
+              ].map(({ key, label, disabled }) => (
+                <button key={key}
+                  onClick={() => { if (!disabled) setActiveTab(key); }}
                   style={{
-                    padding: "10px 4px", borderRadius: 8, border: "none", cursor: "pointer", fontSize: 12, fontWeight: 700,
+                    padding: "10px 4px", borderRadius: 8, border: "none",
+                    cursor: disabled ? "not-allowed" : "pointer",
+                    fontSize: disabled ? 10 : 12, fontWeight: 700,
                     background: activeTab === key ? "rgba(99,102,241,0.8)" : "none",
-                    color: activeTab === key ? "#fff" : "rgba(255,255,255,0.4)",
+                    color: disabled ? "rgba(255,255,255,0.25)" : activeTab === key ? "#fff" : "rgba(255,255,255,0.4)",
                     transition: "all 0.2s",
+                    position: "relative",
+                    lineHeight: 1.3,
                   }}
-                >{label}</button>
+                >
+                  {disabled ? (
+                    <span>
+                      🔒 モンテカルロ<br/>
+                      <span style={{ fontSize: 9, color: "#f59e0b", fontWeight: 800 }}>近日限定公開！</span>
+                    </span>
+                  ) : label}
+                </button>
               ))}
             </div>
 
             <div style={styles.card}>
               {activeTab === "diagnosis" && <DiagnosisResult answers={answers} initialCapital={capitalNum} />}
               {activeTab === "risk" && <RiskCalculator initialCapital={capitalNum} />}
-              {activeTab === "monte" && <MonteCarloSection initialCapital={capitalNum} />}
             </div>
 
             {activeTab === "diagnosis" && (
